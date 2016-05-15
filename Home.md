@@ -1,6 +1,6 @@
 # Application
 
-The application is a housing portal based on the API provided by [Oikotie asunnot](oikotie.asunnot.fi). The application utilities the api to fill the database with cards in a format to be used on the site. Using a custom database enables the usage of other similar apis in the future.
+The application is a housing portal based on the API provided by [Oikotie asunnot](http://oikotie.asunnot.fi). The application utilities the api to fill the database with cards in a format to be used on the site. Using a custom database enables the usage of other similar apis in the future.
 
 The application is a ruby on rails application with bootstrap and react. ReactJS was chosen to practice the framework. Bootstrap was chosen similarly.  
 
@@ -10,7 +10,7 @@ When user requests the search page, the set api is called with the given paramet
 
 ## Frameworks
 
-The [Oikotie asunnot](oikotie.asunnot.fi) is accessed with HTTParty. Front end uses ReactJS and Bootstrap with the rails asset pipeline together with Uglifier and Autoprefixer. The site uses turbolinks with page transitions and nProgress with turbolink loading display.  
+The [Oikotie asunnot](http://oikotie.asunnot.fi) is accessed with HTTParty. Front end uses ReactJS and Bootstrap with the rails asset pipeline together with Uglifier and Autoprefixer. The site uses turbolinks with page transitions and nProgress with turbolink loading display.  
 
 ## Database structure
 
@@ -24,7 +24,7 @@ Testing was done with rspec. Acceptance testing was done with capybara. Coverage
 
 # Continuous integration
 
-[Travis CI](https://travis-ci.org/makeus/WPOHT2016) was used in continuous integration. Travis ran tests and deployed to [Heroku](heroku.com) with each commit to master. Travis also informs coveralls with the coverage received with SimpleCov.
+[Travis CI](https://travis-ci.org/makeus/WPOHT2016) was used in continuous integration. Travis ran tests and deployed to [Heroku](http://heroku.com) with each commit to master. Travis also informs coveralls with the coverage received with SimpleCov.
 
 # Problems 
 
