@@ -41,3 +41,4 @@ The page load times are very high which is caused by the amount of database quer
 | 12.05.2016  | 5h  | Response parsing fixes, react and bootstrap inclusion |
 | 13.05.2016  | 8h  | Card page, search page, search form + navigation styling + unit testing |
 | 14.05.2016  | 8h  | Search from parsing, search results display + acceptance / unit testing |
+| 14.05.2016  | 8h  | Fixes to issues + testing to 100%, documentation |
