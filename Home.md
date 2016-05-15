@@ -16,7 +16,11 @@ The database structure consists of the card and its properties. Each card repres
 
 ## Testing
 
-Testing was done with rspec. Acceptance testing was done with capybara. Coverage on the ruby parts is measured with coveralls and the a the time of writing was at 100%. The testing of ReactJS components was tested with capybara. Coverage for frontend wasn't measured.
+Testing was done with rspec. Acceptance testing was done with capybara. Coverage on the ruby parts is measured with coveralls and SimpleCov. A the time of writing was at 100%. The testing of ReactJS components was tested with capybara. Coverage for frontend wasn't measured.
+
+# Continuous integration
+
+[Travis CI](https://travis-ci.org/makeus/WPOHT2016) was used in continuous integration. Travis ran tests and deployed to [Heroku](heroku.com) with each commit to master. Travis also informs coveralls with the coverage received with SimpleCov.
 
 # Work log
 
