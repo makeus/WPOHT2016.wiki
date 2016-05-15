@@ -1,5 +1,24 @@
-# Work log
+# Application
 
+The application is a housing portal based on the API provided by [Oikotie asunnot](oikotie.asunnot.fi). The application utilities the api to fill the database with cards in a format to be used on the site. Using a custom database enables the usage of other similar apis in the future.
+
+The application is a ruby on rails application with bootstrap and react. ReactJS was chosen to practice the framework. Bootstrap was chosen similarly.  
+
+## Frameworks
+
+The [Oikotie asunnot](oikotie.asunnot.fi) is accessed with HTTParty. Front end uses ReactJS and Bootstrap with the rails asset pipeline together with Uglifier and Autoprefixer. The site uses turbolinks with page transitions and nProgress with turbolink loading display.  
+
+## Database structure
+
+![db](https://raw.githubusercontent.com/makeus/WPOHT2016/master/doc/db.png)
+
+The database structure consists of the card and its properties. Each card represents a housing listing. These cards then have different properties ranging from media and location to generic features such as price. Contact table is used to store contact request done in the site. At the current implementation, the contact requests are not sent further.
+
+## Testing
+
+Testing was done with rspec. Acceptance testing was done with capybara. Coverage on the ruby parts is measured with coveralls and the a the time of writing was at 100%. The testing of ReactJS components was tested with capybara. Coverage for frontend wasn't measured.
+
+# Work log
 
 | Date | Time  | Comment |
 | ------------- | -----------| ------------- |
